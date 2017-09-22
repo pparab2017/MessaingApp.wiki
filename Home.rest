@@ -71,6 +71,8 @@ We have the below tables:
 Design Concepts: 
 We have used PHP to create the API’s and hosted them on the AWS EC2
 Below are the api’s
+
+
 1)	/api/getAllMessages
 
 2)	/api/login
