@@ -72,14 +72,23 @@ Design Concepts:
 We have used PHP to create the API’s and hosted them on the AWS EC2
 Below are the api’s
 1)	/api/getAllMessages
+
 2)	/api/login
+
 3)	/api/signup
+
 4)	/api/getMessagesByRegion/{region}
+
 5)	/api/createNewMessage
+
 6)	/api/deleteMessage/{id}
+
 7)	/api/setMessageAsRead/{id}
+
 8)	/api/setMessageAsUnlock/{id}
+
 9)	/api/getAllUsers
+
 
 Mobile app: We created the app using Android, which is consuming this API’s and 
 The user is authenticated using JWT tokens which is maintained in the shared preferences. 
